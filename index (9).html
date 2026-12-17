@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Junaid Alam (Zunaid) — PHP, Laravel &amp; WordPress Developer</title>
+  <meta name="description" content="Portfolio of Junaid Alam — PHP / Laravel / WordPress developer from Bihar, India. Backend apps, REST APIs, and fast responsive websites." />
+  <meta property="og:title" content="Junaid Alam — Web Developer" />
+  <meta property="og:description" content="PHP, MySQL, Laravel, JavaScript and WordPress projects." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#07070d" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="bg" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a href="#hero" class="logo">JA<span>.</span></a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact" class="pill">Hire me</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="hero" class="hero">
+      <div class="hero-inner">
+        <p class="eyebrow mono">&gt; hello, world — I'm</p>
+        <h1 class="glitch" data-text="Junaid Alam">Junaid Alam</h1>
+        <p class="role mono"><span id="typed"></span><span class="caret">|</span></p>
+        <p class="lead">I build fast, secure backends and clean interfaces — PHP, MySQL, Laravel, REST APIs and WordPress. Based in Bihar, India.</p>
+        <div class="cta">
+          <a href="#projects" class="btn primary">View my work</a>
+          <a href="#contact" class="btn ghost">Get in touch</a>
+        </div>
+      </div>
+      <div class="scroll-hint mono" aria-hidden="true">scroll<span></span></div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="glass reveal">
+        <h2><span class="mono num">01</span> About</h2>
+        <div class="about-grid">
+          <p>
+            I'm a PHP &amp; WordPress developer who enjoys turning messy business requirements into
+            clean, working software. I've built multi-role management systems with role-based access,
+            REST API integrations, and production websites that load fast and rank well.
+          </p>
+          <p>
+            I hold a BCA from Mangalayatan University and I'm currently levelling up with Laravel,
+            Node.js and the modern JavaScript ecosystem. I'm open to full-time roles and freelance projects.
+          </p>
+        </div>
+        <div class="stats">
+          <div><b data-count="2">0</b><span>Live production projects</span></div>
+          <div><b data-count="1" data-suffix="+">0</b><span>Year of experience</span></div>
+          <div><b data-count="7">0</b><span>Projects on GitHub &amp; web</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <h2 class="reveal"><span class="mono num">02</span> Skills</h2>
+      <div class="skill-grid">
+        <div class="glass reveal">
+          <h3>Backend</h3>
+          <ul class="chips"><li>PHP</li><li>Laravel</li><li>MySQL</li><li>REST APIs</li><li>RBAC / Auth</li><li>SQL Server</li></ul>
+        </div>
+        <div class="glass reveal">
+          <h3>Frontend</h3>
+          <ul class="chips"><li>JavaScript</li><li>HTML5</li><li>CSS3</li><li>Bootstrap</li><li>jQuery</li><li>Three.js</li></ul>
+        </div>
+        <div class="glass reveal">
+          <h3>CMS</h3>
+          <ul class="chips"><li>WordPress</li><li>Elementor</li><li>WooCommerce</li><li>SEO</li><li>cPanel</li></ul>
+        </div>
+        <div class="glass reveal">
+          <h3>DevOps &amp; Tools</h3>
+          <ul class="chips"><li>Git &amp; GitHub</li><li>GitHub Actions</li><li>Linux / Bash</li><li>DNS &amp; HTTP</li><li>Postman</li><li>VS Code</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <h2 class="reveal"><span class="mono num">03</span> Projects</h2>
+      <div class="project-grid">
+
+        <article class="card tilt reveal">
+          <span class="tag mono">Full-stack · 2024–25</span>
+          <h3>Franchise Management System</h3>
+          <p>Multi-role platform with role-based dashboards, session management and a normalised multi-tenant database schema.</p>
+          <ul class="chips small"><li>PHP</li><li>MySQL</li><li>JavaScript</li><li>RBAC</li><li>REST API</li></ul>
+          <a href="https://app.octi.in" target="_blank" rel="noopener" class="link">Live app →</a>
+        </article>
+
+        <article class="card tilt reveal">
+          <span class="tag mono">WordPress · Live</span>
+          <h3>octi.in</h3>
+          <p>Responsive production website customised to the client's brand, with page-speed tuning, on-page SEO, hosting and deployment handled end to end.</p>
+          <ul class="chips small"><li>WordPress</li><li>Elementor</li><li>CSS</li><li>SEO</li></ul>
+          <a href="https://octi.in" target="_blank" rel="noopener" class="link">Visit site →</a>
+        </article>
+
+        <article class="card tilt reveal">
+          <span class="tag mono">Game · Real-time</span>
+          <h3>Arrow Escape</h3>
+          <p>A multiplayer real-time browser game — players race to escape the board in a shared live session.</p>
+          <ul class="chips small"><li>JavaScript</li><li>WebSockets</li><li>Multiplayer</li></ul>
+          <a href="https://github.com/junaidalam10x/arrow-escape" target="_blank" rel="noopener" class="link">View on GitHub →</a>
+        </article>
+
+        <article class="card tilt reveal">
+          <span class="tag mono">PWA · Offline</span>
+          <h3>My Calendar</h3>
+          <p>An offline-first calendar progressive web app that installs on your phone and works without a connection.</p>
+          <ul class="chips small"><li>PWA</li><li>Service Worker</li><li>JavaScript</li></ul>
+          <a href="https://github.com/junaidalam10x/my-calendar" target="_blank" rel="noopener" class="link">View on GitHub →</a>
+        </article>
+
+        <article class="card tilt reveal">
+          <span class="tag mono">UI craft</span>
+          <h3>Flip Clock</h3>
+          <p>A smooth animated flip clock — web version plus a native Android build.</p>
+          <ul class="chips small"><li>CSS animation</li><li>JavaScript</li><li>Android</li></ul>
+          <div class="links">
+            <a href="https://github.com/junaidalam10x/flip-clock" target="_blank" rel="noopener" class="link">Web →</a>
+            <a href="https://github.com/junaidalam10x/flip-clock-android" target="_blank" rel="noopener" class="link">Android →</a>
+          </div>
+        </article>
+
+        <article class="card tilt reveal">
+          <span class="tag mono">Web app · 2024</span>
+          <h3>English Quiz Platform</h3>
+          <p>Adaptive MCQ platform with authentication, an admin panel and performance analytics for learners.</p>
+          <ul class="chips small"><li>PHP</li><li>MySQL</li><li>JavaScript</li><li>RBAC</li></ul>
+        </article>
+
+      </div>
+      <p class="more reveal"><a href="https://github.com/junaidalam10x" target="_blank" rel="noopener">See everything on GitHub →</a></p>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section">
+      <h2 class="reveal"><span class="mono num">04</span> Experience &amp; Education</h2>
+      <div class="timeline">
+        <div class="t-item glass reveal">
+          <span class="mono date">Sep 2025 — Present</span>
+          <h3>PHP &amp; WordPress Developer</h3>
+          <p class="org">Openmind Computech Services Pvt Ltd</p>
+          <p>Building backend applications in PHP/MySQL with role-based authentication, integrating REST APIs, delivering full-stack modules and WordPress/Elementor sites.</p>
+        </div>
+        <div class="t-item glass reveal">
+          <span class="mono date">2022 — 2025</span>
+          <h3>BCA — Bachelor of Computer Applications</h3>
+          <p class="org">Mangalayatan University</p>
+          <p>Computer science fundamentals, web development, databases and software engineering.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <div class="glass reveal center">
+        <h2><span class="mono num">05</span> Let's build something</h2>
+        <p>Open to full-time roles and freelance web projects. Drop me a line — I usually reply within a day.</p>
+        <a class="btn primary big" href="mailto:junaidalam.dev@gmail.com">junaidalam.dev@gmail.com</a>
+        <div class="socials mono">
+          <a href="https://github.com/junaidalam10x" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://in.linkedin.com/in/junaidalam10x" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+      <footer class="mono">© <span id="year"></span> Junaid Alam · Built with Three.js</footer>
+    </section>
+  </main>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
