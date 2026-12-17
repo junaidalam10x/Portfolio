@@ -1,190 +1,339 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Junaid Alam (Zunaid) — PHP, Laravel &amp; WordPress Developer</title>
-  <meta name="description" content="Portfolio of Junaid Alam — PHP / Laravel / WordPress developer from Bihar, India. Backend apps, REST APIs, and fast responsive websites." />
-  <meta property="og:title" content="Junaid Alam — Web Developer" />
-  <meta property="og:description" content="PHP, MySQL, Laravel, JavaScript and WordPress projects." />
-  <meta property="og:type" content="website" />
-  <meta name="theme-color" content="#07070d" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Junaid Alam — Fullstack Developer</title>
+<meta name="description" content="Junaid Alam — Fullstack PHP/Laravel developer building things that work.">
+<link rel="canonical" href="https://junaidalam.freedev.app/">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0B0E14">
+
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="shortcut icon" href="favicon.ico">
+
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Junaid Alam — Fullstack Developer">
+<meta property="og:description" content="Fullstack PHP/Laravel developer building things that work. Available for work — Pan India.">
+<meta property="og:url" content="https://junaidalam.freedev.app/">
+<meta property="og:site_name" content="Junaid Alam">
+<meta property="og:image" content="https://junaidalam.freedev.app/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Junaid Alam — Fullstack Developer">
+<meta name="twitter:description" content="Fullstack PHP/Laravel developer building things that work.">
+<meta name="twitter:image" content="https://junaidalam.freedev.app/og-image.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Junaid Alam",
+  "url": "https://junaidalam.freedev.app/",
+  "image": "https://junaidalam.freedev.app/photo.webp",
+  "jobTitle": "Fullstack Developer (PHP / Laravel)",
+  "description": "Fullstack PHP/Laravel developer based in Bihar, India, building WordPress, Laravel, and custom web applications.",
+  "knowsAbout": ["PHP", "Laravel", "MySQL", "JavaScript", "WordPress", "REST APIs", "ASP.NET", "C#"],
+  "email": "mailto:junaidamlori@gmail.com",
+  "sameAs": [
+    "https://linkedin.com/in/junaidalam10x",
+    "https://github.com/junaidalam10x",
+    "https://twitter.com/junaidalam10x",
+    "https://instagram.com/junaidalam10x",
+    "https://youtube.com/@junaidalam10x",
+    "https://medium.com/@junaidalam10x"
+  ],
+  "address": {
+    "@type": "PostalAddress",
+    "addressRegion": "Bihar",
+    "addressCountry": "IN"
+  },
+  "workLocation": {
+    "@type": "Place",
+    "name": "Pan India (Remote)"
+  }
+}
+</script><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<noscript><style>.reveal{opacity:1 !important;transform:none !important;}</style></noscript>
 </head>
 <body>
-  <canvas id="bg" aria-hidden="true"></canvas>
-  <div class="grain" aria-hidden="true"></div>
-  <div class="progress" id="progress" aria-hidden="true"></div>
 
-  <header class="nav">
-    <a href="#hero" class="logo">JA<span>.</span></a>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#projects">Projects</a>
-      <a href="#experience">Experience</a>
-      <a href="#contact" class="pill">Hire me</a>
-    </nav>
-  </header>
+<canvas id="scene" aria-hidden="true"></canvas>
+<div class="vignette" aria-hidden="true"></div>
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+<div class="progress" id="progress" aria-hidden="true"></div>
 
-  <main>
-    <!-- HERO -->
-    <section id="hero" class="hero">
-      <div class="hero-inner">
-        <p class="eyebrow mono">&gt; hello, world — I'm</p>
-        <h1 class="glitch" data-text="Junaid Alam">Junaid Alam</h1>
-        <p class="role mono"><span id="typed"></span><span class="caret">|</span></p>
-        <p class="lead">I build fast, secure backends and clean interfaces — PHP, MySQL, Laravel, REST APIs and WordPress. Based in Bihar, India.</p>
-        <div class="cta">
-          <a href="#projects" class="btn primary">View my work</a>
-          <a href="#contact" class="btn ghost">Get in touch</a>
+<nav>
+  <div class="nav-inner">
+    <div class="logo">JA<span>.</span></div>
+    <div class="nav-links">
+      <a href="#work">~/work</a>
+      <a href="#about">~/about</a>
+      <a href="#contact">~/contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero wrap">
+  <div class="hero-copy">
+    <div class="terminal">
+      <div class="terminal-bar"><i></i><i></i><i></i></div>
+      <div class="terminal-body">
+        <div class="line"><span class="prompt">$</span> <span class="out">whoami</span></div>
+        <div class="line out">junaid_alam — fullstack developer</div>
+        <div class="line"><span class="prompt">$</span> <span class="out">status</span></div>
+        <div class="line out">available for <span id="typeWord">work</span><span class="cursor"></span></div>
+      </div>
+    </div>
+
+    <h1>Junaid Alam</h1>
+    <p class="tagline">Fullstack developer building things that work — PHP, Laravel, and clean code, shipped without the fluff.</p>
+
+    <div class="badge"><span class="dot"></span> open to work</div>
+
+    <div class="cta-row">
+      <a class="btn btn-primary" href="#contact">Get in touch</a>
+      <a class="btn btn-ghost" href="#work">See the work</a>
+    </div>
+  </div>
+  <div class="scroll-hint" aria-hidden="true"><b></b>scroll</div>
+</header>
+
+<section class="section" id="about">
+  <div class="wrap">
+    <div class="panel reveal">
+      <span class="section-label">01 — about</span>
+      <h2>Not from a bootcamp. From production.</h2>
+      <div class="about-grid">
+        <div class="about-photo" id="photo">
+          <img src="photo.webp" alt="Junaid Alam" width="400" height="400" loading="lazy">
+        </div>
+        <p class="about-text">
+          I'm a PHP/Laravel developer based in Bihar, India, fresh off a BCA from Mangalayatan University (2022–2025).
+          Most of what I know, I learned by shipping — building real sites that real people use, not tutorial projects
+          that sit in a folder. I work across <strong>PHP, MySQL, JavaScript, and REST APIs</strong>, I'm deep into
+          <strong>Laravel</strong> right now, and I build on <strong>WordPress/Elementor</strong> when that's the right
+          tool for the job. I'd rather ship something small and working than something big and half-finished.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="panel reveal">
+      <span class="section-label">02 — stack</span>
+      <h2>What I build with</h2>
+      <div class="skill-groups">
+      <div class="skill-group">
+        <h3>core stack</h3>
+        <div class="chip-row">
+          <span class="chip chip-core">PHP</span>
+          <span class="chip chip-core">Laravel</span>
+          <span class="chip chip-core">MySQL</span>
+          <span class="chip chip-core">REST APIs</span>
         </div>
       </div>
-      <div class="scroll-hint mono" aria-hidden="true">scroll<span></span></div>
-    </section>
-
-    <!-- ABOUT -->
-    <section id="about" class="section">
-      <div class="glass reveal">
-        <h2><span class="mono num">01</span> About</h2>
-        <div class="about-grid">
-          <p>
-            I'm a PHP &amp; WordPress developer who enjoys turning messy business requirements into
-            clean, working software. I've built multi-role management systems with role-based access,
-            REST API integrations, and production websites that load fast and rank well.
-          </p>
-          <p>
-            I hold a BCA from Mangalayatan University and I'm currently levelling up with Laravel,
-            Node.js and the modern JavaScript ecosystem. I'm open to full-time roles and freelance projects.
-          </p>
-        </div>
-        <div class="stats">
-          <div><b data-count="2">0</b><span>Live production projects</span></div>
-          <div><b data-count="1" data-suffix="+">0</b><span>Year of experience</span></div>
-          <div><b data-count="7">0</b><span>Projects on GitHub &amp; web</span></div>
+      <div class="skill-group">
+        <h3>frontend & cms</h3>
+        <div class="chip-row">
+          <span class="chip">HTML/CSS</span>
+          <span class="chip">JavaScript</span>
+          <span class="chip">jQuery</span>
+          <span class="chip">Ajax</span>
+          <span class="chip">JSON</span>
+          <span class="chip">Bootstrap</span>
+          <span class="chip">Tailwind</span>
+          <span class="chip">WordPress / Elementor</span>
         </div>
       </div>
-    </section>
-
-    <!-- SKILLS -->
-    <section id="skills" class="section">
-      <h2 class="reveal"><span class="mono num">02</span> Skills</h2>
-      <div class="skill-grid">
-        <div class="glass reveal">
-          <h3>Backend</h3>
-          <ul class="chips"><li>PHP</li><li>Laravel</li><li>MySQL</li><li>REST APIs</li><li>RBAC / Auth</li><li>SQL Server</li></ul>
-        </div>
-        <div class="glass reveal">
-          <h3>Frontend</h3>
-          <ul class="chips"><li>JavaScript</li><li>HTML5</li><li>CSS3</li><li>Bootstrap</li><li>jQuery</li><li>Three.js</li></ul>
-        </div>
-        <div class="glass reveal">
-          <h3>CMS</h3>
-          <ul class="chips"><li>WordPress</li><li>Elementor</li><li>WooCommerce</li><li>SEO</li><li>cPanel</li></ul>
-        </div>
-        <div class="glass reveal">
-          <h3>DevOps &amp; Tools</h3>
-          <ul class="chips"><li>Git &amp; GitHub</li><li>GitHub Actions</li><li>Linux / Bash</li><li>DNS &amp; HTTP</li><li>Postman</li><li>VS Code</li></ul>
+      <div class="skill-group">
+        <h3>also worked with</h3>
+        <div class="chip-row">
+          <span class="chip">C</span>
+          <span class="chip">C++</span>
+          <span class="chip">C#</span>
+          <span class="chip">ASP.NET</span>
+          <span class="chip">MVC (C#)</span>
+          <span class="chip">Entity Framework</span>
+          <span class="chip">MS SQL Server</span>
+          <span class="chip">Python (basic)</span>
         </div>
       </div>
-    </section>
-
-    <!-- PROJECTS -->
-    <section id="projects" class="section">
-      <h2 class="reveal"><span class="mono num">03</span> Projects</h2>
-      <div class="project-grid">
-
-        <article class="card tilt reveal">
-          <span class="tag mono">Full-stack · 2024–25</span>
-          <h3>Franchise Management System</h3>
-          <p>Multi-role platform with role-based dashboards, session management and a normalised multi-tenant database schema.</p>
-          <ul class="chips small"><li>PHP</li><li>MySQL</li><li>JavaScript</li><li>RBAC</li><li>REST API</li></ul>
-          <a href="https://app.octi.in" target="_blank" rel="noopener" class="link">Live app →</a>
-        </article>
-
-        <article class="card tilt reveal">
-          <span class="tag mono">WordPress · Live</span>
-          <h3>octi.in</h3>
-          <p>Responsive production website customised to the client's brand, with page-speed tuning, on-page SEO, hosting and deployment handled end to end.</p>
-          <ul class="chips small"><li>WordPress</li><li>Elementor</li><li>CSS</li><li>SEO</li></ul>
-          <a href="https://octi.in" target="_blank" rel="noopener" class="link">Visit site →</a>
-        </article>
-
-        <article class="card tilt reveal">
-          <span class="tag mono">Game · Real-time</span>
-          <h3>Arrow Escape</h3>
-          <p>A multiplayer real-time browser game — players race to escape the board in a shared live session.</p>
-          <ul class="chips small"><li>JavaScript</li><li>WebSockets</li><li>Multiplayer</li></ul>
-          <a href="https://github.com/junaidalam10x/arrow-escape" target="_blank" rel="noopener" class="link">View on GitHub →</a>
-        </article>
-
-        <article class="card tilt reveal">
-          <span class="tag mono">PWA · Offline</span>
-          <h3>My Calendar</h3>
-          <p>An offline-first calendar progressive web app that installs on your phone and works without a connection.</p>
-          <ul class="chips small"><li>PWA</li><li>Service Worker</li><li>JavaScript</li></ul>
-          <a href="https://github.com/junaidalam10x/my-calendar" target="_blank" rel="noopener" class="link">View on GitHub →</a>
-        </article>
-
-        <article class="card tilt reveal">
-          <span class="tag mono">UI craft</span>
-          <h3>Flip Clock</h3>
-          <p>A smooth animated flip clock — web version plus a native Android build.</p>
-          <ul class="chips small"><li>CSS animation</li><li>JavaScript</li><li>Android</li></ul>
-          <div class="links">
-            <a href="https://github.com/junaidalam10x/flip-clock" target="_blank" rel="noopener" class="link">Web →</a>
-            <a href="https://github.com/junaidalam10x/flip-clock-android" target="_blank" rel="noopener" class="link">Android →</a>
-          </div>
-        </article>
-
-        <article class="card tilt reveal">
-          <span class="tag mono">Web app · 2024</span>
-          <h3>English Quiz Platform</h3>
-          <p>Adaptive MCQ platform with authentication, an admin panel and performance analytics for learners.</p>
-          <ul class="chips small"><li>PHP</li><li>MySQL</li><li>JavaScript</li><li>RBAC</li></ul>
-        </article>
-
-      </div>
-      <p class="more reveal"><a href="https://github.com/junaidalam10x" target="_blank" rel="noopener">See everything on GitHub →</a></p>
-    </section>
-
-    <!-- EXPERIENCE -->
-    <section id="experience" class="section">
-      <h2 class="reveal"><span class="mono num">04</span> Experience &amp; Education</h2>
-      <div class="timeline">
-        <div class="t-item glass reveal">
-          <span class="mono date">Sep 2025 — Present</span>
-          <h3>PHP &amp; WordPress Developer</h3>
-          <p class="org">Openmind Computech Services Pvt Ltd</p>
-          <p>Building backend applications in PHP/MySQL with role-based authentication, integrating REST APIs, delivering full-stack modules and WordPress/Elementor sites.</p>
-        </div>
-        <div class="t-item glass reveal">
-          <span class="mono date">2022 — 2025</span>
-          <h3>BCA — Bachelor of Computer Applications</h3>
-          <p class="org">Mangalayatan University</p>
-          <p>Computer science fundamentals, web development, databases and software engineering.</p>
+      <div class="skill-group">
+        <h3>languages</h3>
+        <div class="chip-row">
+          <span class="chip">Hindi — native</span>
+          <span class="chip">Urdu — native</span>
+          <span class="chip">Bhojpuri — native</span>
+          <details class="chip-expand">
+            <summary>English</summary>
+            <div class="chip-expand-panel">
+              <span class="sub-chip">Reading — strong</span>
+              <span class="sub-chip">Writing — strong</span>
+              <span class="sub-chip">Speaking — improving</span>
+            </div>
+          </details>
         </div>
       </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section id="contact" class="section contact">
-      <div class="glass reveal center">
-        <h2><span class="mono num">05</span> Let's build something</h2>
-        <p>Open to full-time roles and freelance web projects. Drop me a line — I usually reply within a day.</p>
-        <a class="btn primary big" href="mailto:junaidalam.dev@gmail.com">junaidalam.dev@gmail.com</a>
-        <div class="socials mono">
-          <a href="https://github.com/junaidalam10x" target="_blank" rel="noopener">GitHub</a>
-          <a href="https://in.linkedin.com/in/junaidalam10x" target="_blank" rel="noopener">LinkedIn</a>
+      <div class="skill-group">
+        <h3>tools & workflow</h3>
+        <div class="chip-row">
+          <span class="chip">Git / GitHub</span>
+          <span class="chip">Postman</span>
+          <span class="chip">Apache</span>
+          <span class="chip">FTP</span>
+          <span class="chip">MS Office (Word/Excel/PPT, 365)</span>
+          <details class="chip-expand">
+            <summary>AI-assisted development</summary>
+            <div class="chip-expand-panel">
+              <span class="sub-chip">ChatGPT</span>
+              <span class="sub-chip">Claude</span>
+              <span class="sub-chip">Gemini</span>
+              <span class="sub-chip">Grok</span>
+              <span class="sub-chip">DeepSeek</span>
+              <span class="sub-chip">Kimi</span>
+              <span class="sub-chip">Copilot</span>
+              <span class="sub-chip">Codex</span>
+            </div>
+          </details>
         </div>
       </div>
-      <footer class="mono">© <span id="year"></span> Junaid Alam · Built with Three.js</footer>
-    </section>
-  </main>
+      </div>
+    </div>
+  </div>
+</section>
 
-  <script type="module" src="script.js"></script>
+<section class="section" id="work">
+  <div class="wrap">
+    <span class="section-label reveal">03 — work</span>
+    <h2 class="reveal">Recent builds</h2>
+
+    <div class="changelog">
+
+      <div class="entry tilt reveal">
+        <div class="entry-head">
+          <span class="version">v1.2.0</span>
+          <span class="status-tag status-live">live</span>
+        </div>
+        <h3>OCTI.IN</h3>
+        <p>A live WordPress/Elementor build — designed, built, and deployed end to end, from layout to launch.</p>
+        <div class="stack-row">
+          <span class="stack-tag">WordPress</span>
+          <span class="stack-tag">Elementor</span>
+        </div>
+        <a class="entry-link" href="https://octi.in" target="_blank" rel="noopener">view live →</a>
+      </div>
+
+      <div class="entry tilt reveal">
+        <div class="entry-head">
+          <span class="version">v1.0.0</span>
+          <span class="status-tag status-live">live</span>
+        </div>
+        <h3>Franchise Management System</h3>
+        <p>A system for managing franchise operations — built to handle real workflows, not just CRUD demos.</p>
+        <div class="stack-row">
+          <span class="stack-tag">PHP</span>
+          <span class="stack-tag">MySQL</span>
+          <span class="stack-tag">JavaScript</span>
+          <span class="stack-tag">HTML/CSS</span>
+        </div>
+        <a class="entry-link" href="https://app.octi.in" target="_blank" rel="noopener">view live →</a>
+      </div>
+
+      <div class="entry tilt reveal">
+        <div class="entry-head">
+          <span class="version">v1.0.0</span>
+          <span class="status-tag status-shipped">shipped</span>
+        </div>
+        <h3>English Quiz Platform</h3>
+        <p>An interactive quiz platform for practicing English — question flow, scoring, and results handled server-side.</p>
+        <div class="stack-row">
+          <span class="stack-tag">PHP</span>
+          <span class="stack-tag">MySQL</span>
+          <span class="stack-tag">JavaScript</span>
+        </div>
+        <span class="entry-link disabled">link coming soon</span>
+      </div>
+
+      <div class="entry tilt reveal">
+        <div class="entry-head">
+          <span class="version">v2.0.0</span>
+          <span class="status-tag status-live">live demo below</span>
+        </div>
+        <h3>Flip Clock UI</h3>
+        <p>A personal front-end project — a stylized flip clock, rebuilt from a hand-drawn sketch. Here it is, actually running:</p>
+        <div class="flip-demo" id="flipDemo">
+          <div class="flip-unit" id="fh">00</div>
+          <div class="flip-sep">:</div>
+          <div class="flip-unit" id="fm">00</div>
+          <div class="flip-sep">:</div>
+          <div class="flip-unit" id="fs">00</div>
+        </div>
+        <div class="stack-row">
+          <span class="stack-tag">HTML</span>
+          <span class="stack-tag">CSS</span>
+          <span class="stack-tag">JavaScript</span>
+        </div>
+        <a class="entry-link" href="https://github.com/junaidalam10x/flip-clock" target="_blank" rel="noopener">source →</a>
+        <a class="entry-link" href="https://github.com/junaidalam10x/flip-clock-android" target="_blank" rel="noopener">android →</a>
+      </div>
+
+    </div>
+
+    <span class="sub-heading reveal">// more on github</span>
+    <div class="mini-grid">
+      <a class="mini reveal" href="https://github.com/junaidalam10x/arrow-escape" target="_blank" rel="noopener">
+        <b>arrow-escape</b><span>Multiplayer real-time game.</span><em>view repo →</em>
+      </a>
+      <a class="mini reveal" href="https://github.com/junaidalam10x/my-calendar" target="_blank" rel="noopener">
+        <b>my-calendar</b><span>Offline-first calendar PWA.</span><em>view repo →</em>
+      </a>
+      <a class="mini reveal" href="https://github.com/junaidalam10x" target="_blank" rel="noopener">
+        <b>all repositories</b><span>Everything else I'm building.</span><em>github.com/junaidalam10x →</em>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <div class="wrap">
+    <div class="panel reveal">
+      <span class="section-label">04 — contact</span>
+      <h2>Let's talk</h2>
+      <div class="contact-grid">
+        <a class="contact-card" href="mailto:junaidamlori@gmail.com">
+          <span class="label">email</span>
+          <span class="value">junaidamlori@gmail.com</span>
+        </a>
+        <a class="contact-card" href="https://wa.me/918521159292" target="_blank" rel="noopener">
+          <span class="label">whatsapp</span>
+          <span class="value">+91 85211 59292</span>
+        </a>
+        <a class="contact-card" href="https://linkedin.com/in/junaidalam10x" target="_blank" rel="noopener">
+          <span class="label">linkedin</span>
+          <span class="value">/in/junaidalam10x</span>
+        </a>
+        <a class="contact-card" href="https://github.com/junaidalam10x" target="_blank" rel="noopener">
+          <span class="label">github</span>
+          <span class="value">@junaidalam10x</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  built by Junaid Alam — © <span id="year"></span>
+</footer>
+
+<script type="module" src="script.js"></script>
 </body>
 </html>
