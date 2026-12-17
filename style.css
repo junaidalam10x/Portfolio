@@ -298,8 +298,9 @@ footer{
 @media (max-width:640px){
   .nav-links{gap:16px;font-size:11px;}
   .section{padding:60px 0;}
-  .hero{padding-top:100px;}
-  .hero-copy{padding-top:26vh;}
+  .hero{min-height:auto;justify-content:flex-start;padding-top:96px;padding-bottom:50px;}
+  .hero-copy{padding-top:0;}
+  .terminal{margin-bottom:26px;}
   .scroll-hint{display:none;}
 }
 @media (hover:none){.cursor-glow{display:none;}}
